@@ -1,0 +1,9 @@
+{
+  "name": "Hunter System \u2013 Real World Fitness RPG",
+  "short_name": "Hunter System",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d19",
+  "theme_color": "#080d19",
+  "description": "A free, private, Solo Leveling-inspired fitness progression tracker."
+}
